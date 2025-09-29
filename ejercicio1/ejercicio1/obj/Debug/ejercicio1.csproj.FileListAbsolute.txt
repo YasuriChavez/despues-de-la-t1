@@ -1,0 +1,7 @@
+C:\PRACTICAS\ejercicio1\ejercicio1\bin\Debug\ejercicio1.exe.config
+C:\PRACTICAS\ejercicio1\ejercicio1\bin\Debug\ejercicio1.exe
+C:\PRACTICAS\ejercicio1\ejercicio1\bin\Debug\ejercicio1.pdb
+C:\PRACTICAS\ejercicio1\ejercicio1\obj\Debug\ejercicio1.csproj.AssemblyReference.cache
+C:\PRACTICAS\ejercicio1\ejercicio1\obj\Debug\ejercicio1.csproj.CoreCompileInputs.cache
+C:\PRACTICAS\ejercicio1\ejercicio1\obj\Debug\ejercicio1.exe
+C:\PRACTICAS\ejercicio1\ejercicio1\obj\Debug\ejercicio1.pdb
